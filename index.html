@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thai Products | Premium Fermented Fish Sauce</title>
+    <meta name="description"
+        content="Authentic Thai fermented fish sauce. Premium quality, rich aroma, and perfect for Thai and Isan cuisine.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">Thai Products</div>
+            <nav class="nav-links">
+                <a href="#story">Story</a>
+                <a href="#highlights">Highlights</a>
+                <a href="#usage">Usage</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-sticky">
+                <div id="hero-image-container"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Thai Products<br><span>Fermented Fish Sauce</span></h1>
+                    <p class="hero-tagline">The authentic taste of traditional Pla Ra, perfected.</p>
+                </div>
+                <!-- Fallback for no-js -->
+                <noscript>
+                    <img src="assets/images/frames/frame_000.jpg" alt="Premium Fermented Fish Sauce"
+                        class="hero-fallback-img">
+                </noscript>
+            </div>
+        </section>
+
+        <!-- Product Story -->
+        <section id="story" class="section story-section">
+            <div class="container">
+                <div class="story-grid">
+                    <div class="story-text text-reveal">
+                        <span class="section-label">Our Heritage</span>
+                        <h2>Authentic Thai Tradition</h2>
+                        <p>Pla Ra, an essential ingredient in Thai and Isan culinary history, is celebrated for its deep
+                            umami flavor and rich aroma. Our fermented fish sauce honors centuries of traditional
+                            preparation methods, delivering an unparalleled authentic experience.</p>
+                        <p>Meticulously fermented using premium fish and natural ingredients, every drop encapsulates
+                            the vibrant soul of Southeast Asian cuisine. Trust in a product designed for both local
+                            connoisseurs and the global market.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Highlights -->
+        <section id="highlights" class="section highlights-section">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <span class="section-label">Why Choose Us</span>
+                    <h2>Premium Quality</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🐟</div>
+                        <h3>Authentic Flavor</h3>
+                        <p>Genuine Thai fermented process for a deep, complex umami profile.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌿</div>
+                        <h3>Rich Aroma</h3>
+                        <p>Carefully balanced to enhance dishes without overpowering.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3>High Quality</h3>
+                        <p>Strictly selected ingredients ensuring export-grade standards.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌶️</div>
+                        <h3>Versatile</h3>
+                        <p>Perfect for authentic Thai and Isan cuisine, from Som Tum to curries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Usage Ideas -->
+        <section id="usage" class="section usage-section">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <span class="section-label">Inspiration</span>
+                    <h2>Elevate Your Dishes</h2>
+                </div>
+                <div class="usage-grid">
+                    <div class="usage-item text-reveal" onclick="openRecipe('som_tum')">
+                        <img src="assets/images/som_tum.jpg" alt="Som Tum" class="usage-image">
+                        <h3>Som Tum (Papaya Salad)</h3>
+                        <p>Add the quintessential depth to Thailand's most famous salad.</p>
+                        <span class="view-recipe">View Recipe &rarr;</span>
+                    </div>
+                    <div class="usage-item text-reveal" onclick="openRecipe('curry')">
+                        <img src="assets/images/curry.jpg" alt="Thai Spicy Curry" class="usage-image">
+                        <h3>Spicy Curries</h3>
+                        <p>Enhance the umami base of traditional Thai curries.</p>
+                        <span class="view-recipe">View Recipe &rarr;</span>
+                    </div>
+                    <div class="usage-item text-reveal" onclick="openRecipe('dipping_sauce')">
+                        <img src="assets/images/dipping_sauce.jpg" alt="Dipping Sauce" class="usage-image">
+                        <h3>Dipping Sauces</h3>
+                        <p>Create intense flavor profiles for authentic Isan meat dishes.</p>
+                        <span class="view-recipe">View Recipe &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Recipe Modal -->
+                <div id="recipe-modal" class="modal-overlay">
+                    <div class="modal-content">
+                        <button class="modal-close" onclick="closeRecipe()">&times;</button>
+                        <img id="modal-img" src="" alt="Recipe Image" class="modal-hero-img">
+                        <div class="modal-body">
+                            <h2 id="modal-title">Recipe Title</h2>
+                            <div id="modal-ingredients" class="modal-ingredients"></div>
+                            <div id="modal-instructions" class="modal-instructions"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Thai Products</h3>
+                <p>Delivering authentic flavors to the world.</p>
+            </div>
+            <div class="footer-links">
+                <p>Contact Us</p>
+                <a href="mailto:contact@thaiproducts.com">contact@thaiproducts.com</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Thai Products. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
